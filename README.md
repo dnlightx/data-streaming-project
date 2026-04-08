@@ -1,2 +1,2 @@
 # Data-Engineering-Project
-end to end robust streaming project built with airflow, postgresql, kafka, zookeeper, spark, cassandra db all containerised on docker
+end to end robust streaming project built with airflow, postgresql, kafka, zookeeper, spark, cassandra db, all containerised on docker
