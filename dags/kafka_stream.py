@@ -57,8 +57,7 @@ def stream_data():
         
 stream_data()
     
-
-
+    
 with DAG('user_automation',
     default_args=default_args,
     schedule_interval='@daily',
